@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1761736801 source:c:\users\dell\desktop\cours de c et c++\c++\reste du cour\main.cpp
+	<iostream>
+
+1761758610 source:c:\users\dell\desktop\cours de c et c++\c++\reste du cour\src\personnages .cpp
+	"Personnages .h"
+
+1761824841 c:\users\dell\desktop\cours de c et c++\c++\reste du cour\include\personnages .h
+
