@@ -13,7 +13,7 @@ class Personnage
     int m_niveau;
     int m_degats_arme;
      std::string m_histoireDuPersonnage;
-    // MES METHODES
+    // MES METHODESi
     public :
     Personnage ();
     Personnage(std::string)
